@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tenggat: pencatat tugas kuliah</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Tenggat</h1>
+  <p>Catat tugas kuliah dan kapan harus dikumpulkan.</p>
+  <p id="msg" role="status"></p>
+  <section id="auth">
+    <input id="name" placeholder="Nama (untuk daftar)" maxlength="80" autocomplete="name">
+    <input id="email" type="email" placeholder="Email" autocomplete="email">
+    <input id="pass" type="password" placeholder="Kata sandi (min. 8)" autocomplete="current-password">
+    <button id="login">Masuk</button> <button id="signup">Daftar</button>
+  </section>
+  <section id="app" hidden>
+    <p id="who"></p>
+    <input id="title" placeholder="Nama tugas" maxlength="120" aria-label="Nama tugas">
+    <input id="deadline" type="date" aria-label="Tenggat">
+    <button id="add">Tambah tugas</button>
+    <ul id="list"></ul>
+    <button id="logout">Keluar</button> <button id="remove">Hapus akun</button>
+  </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
